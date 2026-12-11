@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FF2D20">
+    <title>Sin conexión | Spellloud</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            background: #f8f8f8;
+            color: #202020;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        main {
+            max-width: 420px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        button {
+            margin-top: 16px;
+            padding: 12px 22px;
+            border: 0;
+            border-radius: 8px;
+            background: #202020;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Sin conexión</h1>
+
+        <p>
+            No podemos conectarnos con Spellloud en este momento.
+            Comprueba tu conexión a internet e inténtalo nuevamente.
+        </p>
+
+        <button onclick="window.location.reload()">
+            Reintentar conexión
+        </button>
+    </main>
+</body>
+</html>

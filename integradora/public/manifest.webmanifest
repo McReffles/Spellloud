@@ -1,0 +1,21 @@
+{
+    "id": "/",
+    "name": "Spellloud",
+    "short_name": "Spellloud",
+    "description": "Plataforma de administración y gestión de restaurantes.",
+    "lang": "es-MX",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#ffffff",
+    "theme_color": "#FF2D20",
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
